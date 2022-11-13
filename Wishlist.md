@@ -5,7 +5,7 @@
 ## Stuff Nick really wants in 2.1 or later:
 
 * UDP "bufferevents".
-* signalfd support on Linux.
+* signalfd support on Linux - #1342 - **DONE**
 * ~~EVFILT_USER support on kqueue platforms.~~
 * Drop-in support for other DNS resolver implementations.
 * A better Windows backend based on IOCP, WSAEventSelect, and RegisterWaitForSingleObject.  This is nontrivial, since the semantics of FD_WRITE in WSAEventSelect don't actually let you emulate EV_WRITE directly.  Code to look at here includes libunbound and Chris Davis's hybrid-loop stuff.  (Chris has a solution that just uses select for sockets.  libunbound requires the caller to explicitly say when they have gotten WSAEWOULDBLOCK on a socket.)

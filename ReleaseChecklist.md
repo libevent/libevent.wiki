@@ -12,7 +12,7 @@ I wrote up this document as a checklist of stuff to do before putting out a Libe
    * OSX 10.5
    * OpenSolaris
  * Run `make dist` and make sure it generates a good distribution.  You can make sure that it does by running `make distcheck`.
- * Make sure all APIs are documented in lebook and in the doxygen comments.  This is especially important for alpha, beta, and rc releases, where new APIs are born.
+ * Make sure all APIs are documented in [libevent book](https://github.com/libevent/libevent-book) and in the `doxygen` comments.  This is especially important for alpha, beta, and rc releases, where new APIs are born.
 
 ## Part 2: to put out the release
 

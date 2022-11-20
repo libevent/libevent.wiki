@@ -42,6 +42,6 @@ Once the tarball is tested, it's time to put out the release.
   * Increment the versions in `configure.in` and `WIN32-Code/event2/event-config.h` to `${NEW_TAG}-dev`, and increment the version numbers there to `0x02001201`.  The "-dev" and "01" mean that we are a development version, not the released version.
   * Add a new empty section for the next version to the changelog.
 
-### Reference
+## Reference
 
 - ABI compatibility can be tracked on [abi-laboratory](https://abi-laboratory.pro/index.php?view=timeline&l=libevent)

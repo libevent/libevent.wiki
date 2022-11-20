@@ -17,6 +17,7 @@ I wrote up this document as a checklist of stuff to do before putting out a Libe
 ## Part 2: to put out the release
 
  * Generate the changelog using [`changelog.py`](https://github.com/libevent/libevent/blob/master/extra/release/changelog.py)
+ * Document highlights in [`whatsnew-2.2.txt`](https://github.com/libevent/libevent/blob/master/whatsnew-2.2.txt) (actually this is a duplication of information, shouldn't we use [libevent book](https://github.com/libevent/libevent-book) instead?)
  * Update the credits using [`update-contributors.sh`](https://github.com/libevent/libevent/blob/master/extra/release/update-contributors.sh)
  * Increment the version number and version string in configure.in. The next version should be 2.0.18-stable; the numeric version should be `0x02001200` (That is, 02 00 12 00 : the first three bytes are the version number, and the final 00 byte means that this is the actual release of 2.0.18, not some development version between 2.0.18 and 2.0.19.)
  * Increment the `libtool` VERSION_INFO in `Makefile.am`.  See `Makefile.am` for full instructions on what to do in other cases.

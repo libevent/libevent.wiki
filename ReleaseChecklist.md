@@ -32,7 +32,7 @@ Once the tarball is tested, it's time to put out the release.
   * Push the tag to the origin. This is done with `git push origin tag ${NEW_TAG}`
   * Publish the release on github and add there:
     * tarball and signature to github.
-      * `gpg --detach-sign -a /path/to/.tar.gz` (key should be trusted)
+      * `gpg --detach-sign -a /path/to/.tar.gz` (_key should be trusted_)
     * list of contributors (actually it should be not just a list, but contributions itselfs)
       * This can be done using [`Generate release notes content for a release`](https://docs.github.com/en/rest/releases/releases?apiVersion=2022-11-28#generate-release-notes-content-for-a-release) API
   * Add a link on the website and on the old releases page.

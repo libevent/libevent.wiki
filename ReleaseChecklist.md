@@ -5,12 +5,11 @@ I wrote up this document as a checklist of stuff to do before putting out a Libe
 ## Part 1: Before the release
 
  * Look at CI, currently the following is covered:
-   * Linux (fedora, latest)
+   * Linux (ubuntu)
    * OpenBSD
    * FreeBSD
-   * Windows XP
-   * OSX 10.5
-   * OpenSolaris
+   * Windows
+   * OSX
  * Run `make dist` and make sure it generates a good distribution.  You can make sure that it does by running `make distcheck`.
  * Make sure all APIs are documented in [libevent book](https://github.com/libevent/libevent-book) and in the `doxygen` comments.  This is especially important for alpha, beta, and rc releases, where new APIs are born.
 
@@ -31,8 +30,12 @@ Once the tarball is tested, it's time to put out the release.
 
   * Tag the release.  I do this with `git tag -u 165733ea ${NEW_TAG}`
   * Push the tag to the origin. This is done with `git push origin tag ${NEW_TAG}`
-  * Upload the tarball and signature to github.
-    * key should be trusted.
+  * Publish the release on github and add there:
+    * tarball and signature to github.
+      * `gpg --detach-sign -a /path/to/.tar.gz`
+      * key should be trusted.
+    * list of contributors (actually it should be not just a list, but contributions itselfs)
+      * This can be done using [`[Generate release notes content for a release](https://docs.github.com/en/rest/releases/releases?apiVersion=2022-11-28#generate-release-notes-content-for-a-release)`](https://docs.github.com/en/rest/releases/releases?apiVersion=2022-11-28#generate-release-notes-content-for-a-release) API
   * Add a link on the website and on the old releases page.
   * Send an announcement to libevent-users (outdated?)
   * Increment the version in the IRC channel topic by telling chanserv `set #libevent topic Welcome to #libevent! The latest release is ${NEW_TAG}.`
